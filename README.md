@@ -1,4 +1,5 @@
 🩸 Blood Bank Management API
+
 ¡Bienvenido a la API de Gestión del Banco de Sangre! Este proyecto fue desarrollado como parte de la Semana 01 del Bootcamp FastAPI Zero to Hero. Se trata de una solución profesional diseñada para gestionar donantes, verificar horarios de servicio y procesar solicitudes de hemoderivados.
 
 🏛️ Dominio Asignado
